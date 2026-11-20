@@ -9,6 +9,8 @@ It includes tools for performing electronic calculations.
 
 **A free, open-source electronics calculator suite for Linux**
 
+Windows Version: @RandyXi. It is here: https://github.com/RandyXi/QTronics-Toolset/releases
+
 Ohm's Law · Resistor Networks · Filters · Regulators · Signal Generation · Unit Conversion — all in one lightweight desktop app.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
